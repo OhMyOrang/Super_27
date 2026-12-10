@@ -19,11 +19,11 @@ class main {
 		}
         for(int i = 2; i < numRows; i++){
             for(int j = 0; j < arr.get(i-1).size() + 1; j++){
-                if(j == 0 || j == arr.get(i-1).size() + 1){
-                    arr.get(i).add(0);
+                if(j == 0 || j == arr.get(i-1).size()){
+                    arr.get(i).add(1);
                 } else {
-					int temp = arr.get(i-1).get(j); //<<<<<<
-                    arr.get(i).add(arr.get(i-1).get(j-1) + temp);
+					// int temp = arr.get(i-1).get(j); //<<<<<<
+                    arr.get(i).add(arr.get(i-1).get(j-1) + arr.get(i-1).get(j));
                 }
             }
         }
