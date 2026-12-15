@@ -1,3 +1,8 @@
+// import pkg.*;
+import java.util.*;
+import java.time.*;
+import java.lang.*;
+
 // public class ListNode{
 //     int val;
 //     ListNode next;
@@ -9,8 +14,8 @@
 
 class main {
 	public static void main(String args[]) {
-        // ListNode a;
-        // ListNode b;
+        ListNode a;
+        ListNode b;
     }
     public ListNode getIntersectionNode(ListNode headA, ListNode headB) {
         ListNode a = headA;
