@@ -29,7 +29,6 @@ class main {
                 count = count.next;
             }
         }
-        boolean 
         if(listExtra != 0){
             if(count.next != null){
                 count = count.next;
