@@ -1,7 +1,7 @@
 ls
-cd 00something
+cd [something]
 ls
-cd base_code/
+cd [something]
 ls
 javac main.java
 java main
