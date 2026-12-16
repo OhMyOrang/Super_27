@@ -28,10 +28,18 @@ class main {
             for(int j = 0; j < listSize; j++){
                 count = count.next;
             }
-            if(listExtra != 0){
+        }
+        boolean 
+        if(listExtra != 0){
+            if(count.next != null){
                 count = count.next;
-                listExtra--;
             }
+            listExtra--;
+        }
+        if(count != null){
+            ListNode temp = count.next;
+            count.next = null;
+            count = temp;
         }
         return arr;
     }
